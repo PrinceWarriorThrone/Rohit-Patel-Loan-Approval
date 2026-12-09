@@ -43,3 +43,6 @@ For the final model testing, I used the HistGradientBoosting model for submissio
 So according to this data, I can probably conclude that the applicant gets rejected for loan approval. The dataset showed an imbalanced for the target variable. In the models that I used, only the HistGradientBoosting performed the best.
 Both models showed class 0 outperforming class 1 in scores like ROC-AUC, precision, and recall. The project had some ups and downs. I am still unsure if my answer is correct on whether if the applicant got approved or not.
 
+## Code
+
+https://github.com/PrinceWarriorThrone/Rohit-Patel-Kaggle-Project/blob/main/RP_Kaggle_Project.ipynb
