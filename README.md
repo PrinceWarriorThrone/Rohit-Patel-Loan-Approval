@@ -38,6 +38,9 @@ It is also higher than the Logistic Regression model with 0.9030. The support fo
 I also used a confusion matrix to show the logistic regression with comparisons between the predicted and actual defaults along with no defaults for each of them. I then performed a test score for the baseline. This was based on the performance of validation.
 For the final model testing, I used the HistGradientBoosting model for submission(39098, 2) and predicted range(0.0006 to 0.9963).
 
+https://github.com/PrinceWarriorThrone/Rohit-Patel-Loan-Approval/blob/main/Confusion%20Matrix%20for%20Logistic%20Regression.png?raw=true
+
+
 ## Conclusion
 
 So according to this data, I can probably conclude that the applicant gets rejected for loan approval. The dataset showed an imbalanced for the target variable. In the models that I used, only the HistGradientBoosting performed the best.
