@@ -1,5 +1,4 @@
-![](https://clipart-library.com/2023/premium-cash-reward-bonus-work-done-best-employee-rewarding-promotion-order-efficiency-stimulation-boss-subordinate-cartoon-characters_335657-2984.jpg)
-)
+
 
 # Rohit Patel Kaggle Project Loan-Approval
 This repository involves an attempt on using machine learning methods to predict the loan status of the applicant by using the loan approval dataset from the kaggle challenge.
