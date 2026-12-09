@@ -46,3 +46,31 @@ Both models showed class 0 outperforming class 1 in scores like ROC-AUC, precisi
 ## Code
 
 https://github.com/PrinceWarriorThrone/Rohit-Patel-Kaggle-Project/blob/main/RP_Kaggle_Project.ipynb
+
+## Software Setup
+
+pandas
+
+numpy
+
+matplotlib.pyplot
+
+seaborn
+
+scipy.stats - chi2_contingency
+
+model_selection - train_test_split
+
+linear_model - LogisticRegression
+
+ensemble - HistGradientBoostingClassifier
+
+pipeline - make_pipeline
+
+metrics - (accuracy_score, precision_score, recall_score,f1_score, confusion_matrix, roc_auc_score, classification_report)
+
+model_selection - StratifiedKFold, cross_validate
+
+## References
+
+https://www.kaggle.com/competitions/playground-series-s4e10
