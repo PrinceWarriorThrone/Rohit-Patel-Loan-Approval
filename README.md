@@ -17,6 +17,8 @@ There were 7 numerical features and 3 categorical features. There is 1 target fe
 The target feature uses binary methods that only shows 0 and 1. The 1 means that the applicant is approved. The 0 means that the applicant was rejected. There were no missing values and duplicates. I split the data by using training first to see which model performs best.
 The probability for the loan status is 85.76% for class 0 and 14.24% for class 1. This shows an imbalance. 
 
+
+
 ## Preprocessing and cleaning the Data
 
 Even though there were no missing values and duplicates, there are still some problems within the dataset. The type of problems that I encountered were outliers. Some were ok but some showed inaccurate outcomes. The id feature had to be dropped since its meaningless.
@@ -26,10 +28,18 @@ There were 28 rows that had this problem. I addressed this issue by making sure 
 The addition columns have the different types of loan intentions like medical, education, home improvement, and etc. The starting age of employment is also one of them along with the loan grades.
 I also compared the original dataset and cleaned dataset by using the histogram plots. I used age, income, and employment length.
 
+<img width="1920" height="1200" alt="Screenshot (54)" src="https://github.com/user-attachments/assets/7fad8c26-2ad1-4973-92c5-3cd33877fbcb" />
+
+
 ## Data Visualization
 
 I used the 7 numerical features to compare the two classes. The age, income, and employment length showed the most skewedness out of the others. I also showed a percentage comparison involving the categorical features.
 For loan intention, I showed a bar chart that would compare each of the intentions with their percentages based on each class. Class 0 seems to outperform class 1 in some of the categories.
+
+<img width="1920" height="1200" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/4033776b-7795-4a96-9d2c-3a8d39fbf040" />
+<img width="1920" height="1200" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/d2aa5310-c3aa-46e9-bc9e-7fc997eb7050" />
+
+
 
 ## Machine Learning
 
@@ -39,6 +49,8 @@ I also used a confusion matrix to show the logistic regression with comparisons 
 For the final model testing, I used the HistGradientBoosting model for submission(39098, 2) and predicted range(0.0006 to 0.9963).
 
 https://github.com/PrinceWarriorThrone/Rohit-Patel-Loan-Approval/blob/main/Confusion%20Matrix%20for%20Logistic%20Regression.png?raw=true
+
+<img width="658" height="547" alt="Confusion Matrix for Logistic Regression" src="https://github.com/user-attachments/assets/a2fc780a-0012-4112-bac3-e57bfbba8992" />
 
 
 ## Conclusion
