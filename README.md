@@ -64,6 +64,8 @@ If there is a dataset you want based off of approving loans, I would recommend K
 
 ## Code
 
+This will show the codes I did with each steps.
+
 https://github.com/PrinceWarriorThrone/Rohit-Patel-Kaggle-Project/blob/main/RP_Kaggle_Project.ipynb
 
 ## Software Setup
@@ -93,5 +95,12 @@ model_selection - StratifiedKFold, cross_validate
 ## References
 
 https://www.kaggle.com/competitions/playground-series-s4e10
+
 https://www.ibm.com/think/topics/logistic-regression
+
+
+
+
+
+
 
