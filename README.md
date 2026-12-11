@@ -54,8 +54,13 @@ https://github.com/PrinceWarriorThrone/Rohit-Patel-Loan-Approval/blob/main/Confu
 
 ## Conclusion
 
-So according to this data, I can probably conclude that the applicant gets rejected for loan approval. The dataset showed an imbalanced for the target variable. In the models that I used, only the HistGradientBoosting performed the best.
-Both models showed class 0 outperforming class 1 in scores like ROC-AUC, precision, and recall. The project had some ups and downs. I am still unsure if my answer is correct on whether if the applicant got approved or not.
+So according to this data, I observed the dataset by seeing if there were any missing values or duplicates along with cleaning it and developing the type of machine that is needed. The visualization showed me problems that can be resolved like observing the outliers and see which ones need to be removed. The only trouble was the person age feature and person employment length with outliers at 120. The dataset showed an imbalanced for the target variable. I saw the imbalanced on bar charts comparing class 0 and class 1. In the models that I used, only the HistGradientBoosting performed the best.
+Both models showed class 0 outperforming class 1 in scores like ROC-AUC, precision, and recall. The project had some ups and downs. Overall, this project seems to be a potential on developing and coming up with new solutions.
+
+## How to reproduce results?
+
+If there is a dataset you want based off of approving loans, I would recommend Kaggle, since I got my dataset from them. Once you have the dataset, you would need to download their train.csv file and test.csv file. It is required to have both files in your Jupyter notebook so it can generate the dataset and get you started on working. This would get you ready to start coding. The main packages that you need for your python is pandas, NumPy, matplotlib, seaborn, SciPy, and scikit-learn. You can use either Jupyter notebook or google collab. The steps to run your codes is by generating the dataset, checking for missing values and duplicates, looking at data visualizations and their tables to see any outliers or problems, cleaning the data, and preparing the machine for machine learning. Installing the packages is the key to making your codes. To load a dataset, you need pandas to generate it. You can then print missing values, duplicates, and be able to see which features or columns are categorical or numerical along with target and identifier. Matplotlib and seaborn would let you type codes involving data visualization. For seaborn, you can create boxplots for numerical features to see any possible outliers. You would need matplotlib to generate the charts. You would mostly focus on features like age and employment years since they can sneak an age like 120. You can use NumPy to generate an array, solve matrix multiplications, and calculate the mean and standard deviation. SciPy wasn't used in my dataset. However, scikit-learn was used to develop machine learning. This would help you train and test the type of models to run involving the target feature. Using models like Logistic Regression can help you find the scores like accuracy, precision, and ROC-AUC. You can determine to see if this model is strong enough based off the scores. Overall, these steps can help you reproduce the results depending on the dataset.
+
 
 ## Code
 
@@ -88,3 +93,5 @@ model_selection - StratifiedKFold, cross_validate
 ## References
 
 https://www.kaggle.com/competitions/playground-series-s4e10
+https://www.ibm.com/think/topics/logistic-regression
+
