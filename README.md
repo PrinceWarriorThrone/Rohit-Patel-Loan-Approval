@@ -16,7 +16,7 @@ There were 7 numerical features and 3 categorical features. There is 1 target fe
 The target feature uses binary methods that only shows 0 and 1. The 1 means that the applicant is approved. The 0 means that the applicant was rejected. There were no missing values and duplicates. I split the data by using training first to see which model performs best.
 The probability for the loan status is 85.76% for class 0 and 14.24% for class 1. This shows an imbalance. 
 
-
+<img width="1920" height="293" alt="proper screen" src="https://github.com/user-attachments/assets/dc2f6404-84aa-4a16-93ee-d261cce84e8d" />
 
 ## Preprocessing and cleaning the Data
 
@@ -37,6 +37,10 @@ For loan intention, I showed a bar chart that would compare each of the intentio
 
 <img width="1920" height="1200" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/4033776b-7795-4a96-9d2c-3a8d39fbf040" />
 <img width="1920" height="1200" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/d2aa5310-c3aa-46e9-bc9e-7fc997eb7050" />
+
+<img width="989" height="590" alt="loan intention by class percentage" src="https://github.com/user-attachments/assets/aa40d77a-ca53-4347-8543-bf55ae599742" />
+<img width="989" height="590" alt="loan grade by class percentage" src="https://github.com/user-attachments/assets/393f084a-921f-42e7-94a6-a6cc6c3a0bdd" />
+
 
 
 
