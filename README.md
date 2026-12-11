@@ -32,15 +32,16 @@ I also compared the original dataset and cleaned dataset by using the histogram 
 
 ## Data Visualization
 
-I used the 7 numerical features to compare the two classes. The age, income, and employment length showed the most skewedness out of the others. I also showed a percentage comparison involving the categorical features.
-For loan intention, I showed a bar chart that would compare each of the intentions with their percentages based on each class. Class 0 seems to outperform class 1 in some of the categories.
+I used the 7 numerical features to compare the two classes. The age, income, and employment length showed the most skewedness out of the others. I also showed a percentage comparison involving the categorical features. For loan grade, we can see that class 1 outperforms class 0 for loan grade of D.
+For loan intention, I showed a bar chart that would compare each of the intentions with their percentages based on each class. For person on default chart, we can see that N has the highest percentage for class 0 and 1 over Y. The person home ownership has features like mortgage, rent, own, and other. Class 0 has a high percentage in mortgage and other while class 1 has the highest percentage in rent. Class 0 seems to outperform class 1 in some of the categories. In the boxplot above, we can see the outliers for each numerical feature. The histograms for numerical features are shown below with comparisons between class 0 and class 1. You can see the skewedness on person age and person income.
 
 <img width="1920" height="1200" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/4033776b-7795-4a96-9d2c-3a8d39fbf040" />
 <img width="1920" height="1200" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/d2aa5310-c3aa-46e9-bc9e-7fc997eb7050" />
 
 <img width="989" height="590" alt="loan intention by class percentage" src="https://github.com/user-attachments/assets/aa40d77a-ca53-4347-8543-bf55ae599742" />
 <img width="989" height="590" alt="loan grade by class percentage" src="https://github.com/user-attachments/assets/393f084a-921f-42e7-94a6-a6cc6c3a0bdd" />
-
+<img width="989" height="590" alt="home ownership" src="https://github.com/user-attachments/assets/40b0fcc4-faca-42a9-979f-8de74e599a01" />
+<img width="989" height="590" alt="person default on file" src="https://github.com/user-attachments/assets/456c66b6-f24f-450a-b2ea-7964e3630b1a" />
 
 
 
@@ -101,6 +102,8 @@ model_selection - StratifiedKFold, cross_validate
 https://www.kaggle.com/competitions/playground-series-s4e10
 
 https://www.ibm.com/think/topics/logistic-regression
+
+https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html
 
 
 
